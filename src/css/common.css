@@ -26,8 +26,22 @@ ul {
 }
 
 a {
+  color: currentColor;
   text-decoration: none;
-  color: inherit;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 /* Helper class */
@@ -70,6 +84,6 @@ a {
 
 @media screen and (min-width: 1440px) {
   .container {
-    max-width: 1312pxpx;
+    max-width: 1312px;
   }
 }
