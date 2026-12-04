@@ -54,8 +54,7 @@ img {
 }
 @media screen and (min-width: 1312px) {
   .container {
-    max-width: 1440px;
-    margin: 0 auto;
+    max-width: 1312px;
     padding: 0 64px;
   }
 }
