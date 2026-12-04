@@ -1,44 +1,105 @@
-.header {
-  padding: 20px 0;
-}
-.nav {
+.header-stitch .container {
   display: flex;
-  justify-content: space-between;
+  width: 100%;
+  height: 72px;
 }
-.nav-logo {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+.stitch-header-nav {
+  display: none;
 }
-.nav-list {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 40px;
+.stitch-header-logo-link {
+  text-decoration: none;
 }
-.nav-link {
-  position: relative;
-  display: block;
+.stitch-logo-text {
+  font-family: 'Roboto', sans-serif;
   font-weight: 500;
-  letter-spacing: 0.02em;
-  transition: 200ms ease-in;
+  font-size: 31px;
+  line-height: 1.4;
+  color: #000;
 }
-.nav-link:hover,
-.nav-link:focus {
-  color: #747bff;
+.stitch-header-logo-link {
+  display: flex;
+  align-items: center;
 }
-.nav-link::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%) translateY(100%);
-  width: 110%;
-  height: 4px;
-  border-radius: 4px;
-  transform-origin: center;
-  animation: stretch 400ms cubic-bezier(0.68, -0.55, 0.27, 1.55) 200ms both;
+.stitch-header-link {
+  display: none;
 }
-.nav-link.active::after {
-  background: #747bff;
+.stitch-header-button {
+  background-color: transparent;
+  padding: 8px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #000;
+  transition:
+    background-color 250ms ease-in-out,
+    color 250ms ease-in-out;
+}
+.stitch-header-button:hover,
+.stitch-header-button:focus {
+  background-color: #000;
+  color: #fff;
+}
+.stitch-header-button:active {
+  background-color: #444;
+  color: #fff;
+}
+
+.stitch-button-burger-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: auto;
+}
+@media screen and (min-width: 768px) {
+  .header-stitch .container {
+  }
+  .stitch-header-link {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 175px;
+    height: 40px;
+
+    padding: 8px 20px;
+    border: 1px solid #000;
+    background-color: #000;
+    color: #fff;
+    white-space: nowrap;
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #fff;
+    transition:
+      background-color 250ms ease-in-out,
+      color 250ms ease-in-out,
+      border 250ms ease-in-out;
+  }
+  .stitch-header-link:hover,
+  .stitch-header-link:focus {
+    background-color: #fff;
+    color: #000;
+  }
+  .stitch-button-burger-container {
+    gap: 16px;
+  }
+}
+@media screen and (min-width: 1312px) {
+  .stitch-header-nav {
+    display: block;
+  }
+  .stitch-header-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+  }
+  .stitch-header-button {
+    display: none;
+  }
 }
