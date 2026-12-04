@@ -1,14 +1,29 @@
-/* Global style */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
 body {
   font-family: 'Roboto', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 1.5;
-  color: #000;
-  background-color: #ffffff;
+  color: #0f0f11;
+  background-color: #fff;
 }
 
+a {
+  text-decoration: none;
+  display: inline-block;
+  color: inherit;
+}
+
+ul,
+ol {
+  margin: 0px;
+  padding: 0px;
+  list-style-type: none;
+}
 h1,
 h2,
 h3,
@@ -16,60 +31,37 @@ h4,
 h5,
 h6,
 p {
-  margin: 0;
+  padding: 0px;
+  margin: 0px;
 }
 
-ul {
-  margin: 0;
-  padding: 0;
-  list-style-type: none;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-/* Helper class */
-/* .hide {
-  display: none !important;
-} */
-
-/* Base style */
-
-.section {
-  padding: 64px 20px;
-}
-
-@media only screen and (min-width: 768px) {
-  .section {
-    padding: 64px 32px;
-  }
-}
-
-@media only screen and (min-width: 1440px) {
-  .section {
-    padding: 112px 64px;
-  }
-}
-
-.section-title {
-  font-weight: 700;
-  font-size: 36px;
-  line-height: 1.2;
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 .container {
-  max-width: 1280px;
-  padding: 0;
+  max-width: 375px;
+  padding: 0 20px;
   margin: 0 auto;
-
-  /* outline: 2px solid red;
-  outline-offset: -2px; */
 }
 
-@media screen and (min-width: 1440px) {
+.section {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+@media screen and (min-width: 768px) {
   .container {
-    max-width: 1312pxpx;
+    max-width: 768px;
+    padding: 0 32px;
+  }
+}
+
+@media screen and (min-width: 1312px) {
+  .container {
+    max-width: 1312px;
+    padding: 0 64px;
   }
 }
