@@ -100,35 +100,38 @@
 /* Десктоп — від 1312px */
 @media screen and (min-width: 1312px) {
   .hero {
-    padding-top: 48px;
-    padding-bottom: 80px;
+    padding-top: 112px;
+    padding-bottom: 112px;
   }
 
   .hero-container {
-    max-width: 1440px;
-    gap: 0;
+    gap: 40px;
   }
 
   .hero-content {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 80px;
+    width: 100%;
     padding: 0;
-    gap: 0;
-    width: 100%
-    
   }
 
   .hero-title {
-    flex: 1 1 0;
+    flex: 0 1 520px;
     max-width: 616px;
     font-size: 64px;
     line-height: 1.05;
   }
 
   .hero-body {
-    flex: 1 1 0;
+    flex: 0 1 520px;
     max-width: 616px;
+    margin-left: auto;
   }
 
-  .hero-text{
+  .hero-text {
     font-size: 18px;
   }
 
@@ -136,10 +139,4 @@
     width: auto;
     min-width: 148px;
   }
-}
-
-.hero-img{
-    width: 1312px;
-height: 738px;
-margin-top: 40px;
 }
