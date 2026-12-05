@@ -1,0 +1,99 @@
+/* Mobile First — від 375px */
+.stories {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.stories-title {
+  margin-bottom: 32px;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-align: center;
+  color: #000000;
+}
+
+.stories-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stories-item {
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  border: 1px solid #000000;
+  background-color: #ffffff;
+}
+
+.stories-txt {
+  margin: 0;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: left;
+  color: #000000;
+}
+
+.stories-author {
+  margin: 0;
+  margin-top: auto;
+  padding-top: 24px;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: left;
+  color: #000000;
+}
+
+/* Планшет — від 768px */
+@media screen and (min-width: 768px) {
+  .stories {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+
+  .stories-title {
+    margin-bottom: 40px;
+    font-size: 44px;
+    line-height: 1.05;
+  }
+
+  .stories-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+/* Десктоп — від 1312px */
+@media screen and (min-width: 1312px) {
+  .stories {
+    padding-top: 112px;
+    padding-bottom: 112px;
+  }
+
+  .stories-title {
+    margin-bottom: 40px;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.05;
+  }
+
+  .stories-list {
+    gap: 32px;
+  }
+
+  .stories-item {
+    padding: 32px;
+  }
+
+  .stories-txt {
+    font-size: 18px;
+  }
+}
