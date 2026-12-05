@@ -1,0 +1,122 @@
+.contacts {
+  padding-top: 64px;
+  padding-bottom: 64px;
+  text-align: left;
+}
+
+.contacts-title {
+  margin-bottom: 16px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0;
+  color: #000000;
+}
+
+.contacts-description {
+  margin-bottom: 32px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+  color: #000000;
+}
+.contacts-field {
+  margin-bottom: 16px;
+}
+
+.contacts-label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.contacts-input {
+  width: 100%;
+  height: 48px;
+  padding: 12px 16px;
+  border: 1px solid #000000;
+  border-radius: 0;
+  background-color: transparent;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.contacts-textarea {
+  width: 100%;
+  min-height: 180px;
+  padding: 12px 16px;
+  border: 1px solid #000000;
+  border-radius: 0;
+  background-color: transparent;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.5;
+  resize: none;
+}
+.contacts-button {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 24px;
+  margin-top: 8;
+  border: none;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 250ms ease;
+}
+.contacts-button:hover,
+.contacts-button:focus-visible {
+  background-color: #333333;
+}
+.contacts-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 335 / 566;
+  height: auto;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-top: 40px;
+}
+.contacts-field:last-of-type {
+  margin-bottom: 0;
+}
+
+.contacts-button {
+  margin-top: 24px;
+}
+@media screen and (min-width: 768px) {
+  .contacts .container {
+    max-width: 704px;
+  }
+
+  .contacts-image {
+    width: 100%;
+    height: 566px;
+    aspect-ratio: auto;
+    object-fit: cover;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .contacts .container {
+    max-width: 1312px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 80px;
+    align-items: start;
+  }
+
+  .contacts-image {
+    width: 100%;
+    height: 734px;
+    margin-top: 0;
+    object-fit: cover;
+  }
+}
