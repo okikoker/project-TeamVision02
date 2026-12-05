@@ -10,8 +10,17 @@
 @import url('./container.css');
 
 /* Sections style */
+@import url('./common.css');
+
 @import url('./header.css');
-@import url('./vite-promo.css');
-@import url('./badges.css');
-@import url('./back-link.css');
+@import url('./hero.css');
+@import url('./manifesto.css');
+@import url('./the-process.css');
+@import url('./our-works.css');
+@import url('./our-principles.css');
+@import url('./the-materials.css');
+@import url('./testimonials.css');
+@import url('./contacts-form.css');
 @import url('./footer.css');
+@import url('./modal.css');
+@import url('./mobile-menu.css');

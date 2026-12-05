@@ -19,19 +19,17 @@ p {
   margin: 0;
 }
 
-ul {
+ul,
+ol {
   margin: 0;
   padding: 0;
   list-style-type: none;
 }
 
 a {
-  color: currentColor;
   text-decoration: none;
-}
-
-p:last-child {
-  margin-bottom: 0;
+  display: inline-block;
+  color: currentColor;
 }
 
 button {
@@ -71,19 +69,4 @@ img {
   font-weight: 700;
   font-size: 36px;
   line-height: 1.2;
-}
-
-.container {
-  max-width: 1280px;
-  padding: 0;
-  margin: 0 auto;
-
-  /* outline: 2px solid red;
-  outline-offset: -2px; */
-}
-
-@media screen and (min-width: 1440px) {
-  .container {
-    max-width: 1312px;
-  }
 }
