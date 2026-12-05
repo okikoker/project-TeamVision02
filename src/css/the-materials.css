@@ -1,6 +1,6 @@
 .materials {
-  padding-top: 48px;
-  padding-bottom: 48px;
+  padding-top: 64px;
+  padding-bottom: 64px;
 }
 
 .main-title {
@@ -11,7 +11,7 @@
   text-align: center;
   color: #111111;
   margin-top: 0;
-  margin-bottom: 24px;
+  margin-bottom: 40px;
 }
 
 .cards-wrapper {
