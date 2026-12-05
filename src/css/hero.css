@@ -53,12 +53,30 @@
   line-height: 1.25;
   text-align: center;
   cursor: pointer;
-  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid transparent;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+              color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.hero-btn:hover,
+@media (hover: hover) {
+  .hero-btn:hover {
+    background-color: #ffffff;
+    color: #000;
+    border-color: #000;
+  }
+}
+
 .hero-btn:focus {
-  background-color: #26262b;
+  background-color: #ffffff;
+  color: #000;
+  border-color: #000;
+}
+
+.hero-btn:active {
+  background-color: #aaa;
+  color: #000;
+  border-color: #000;
 }
 
 .hero-img {
