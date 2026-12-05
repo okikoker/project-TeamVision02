@@ -1,0 +1,19 @@
+.container {
+  max-width: 335px;
+  padding: 0;
+  margin: 0 auto;
+  /* outline: 2px solid red;
+outline-offset: -2px; */
+}
+/* Styles for Tablet devices */
+@media only screen and (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+/* Styles for Desktop devices */
+@media only screen and (min-width: 1440px) {
+  .container {
+    max-width: 1312px;
+  }
+}
