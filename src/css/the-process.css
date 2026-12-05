@@ -3,13 +3,13 @@
   padding: 64px 0;
 }
 
-.container {
+.the-process .container {
   max-width: 375px;
   margin: 0 auto;
 }
 
 .process-title {
-  font-family: "Roboto", sans-serif;
+  font-family: 'Roboto', sans-serif;
   font-weight: 700;
   font-size: 36px;
   line-height: 1.2;
@@ -40,7 +40,7 @@
 
 .column-num {
   display: block;
-  font-family: "Roboto", sans-serif;
+  font-family: 'Roboto', sans-serif;
   font-weight: 700;
   font-size: 36px;
   line-height: 1.2;
@@ -48,7 +48,7 @@
 }
 
 .column-list li:not(:last-child) div:first-child::after {
-  content: "";
+  content: '';
   position: absolute;
   top: 44px;
   left: 50%;
@@ -70,7 +70,7 @@
 }
 
 .column-title {
-  font-family: "Roboto", sans-serif;
+  font-family: 'Roboto', sans-serif;
   font-weight: 700;
   font-size: 18px;
   line-height: 1.4;
@@ -78,14 +78,14 @@
 }
 
 .column-text {
-  font-family: "Roboto", sans-serif;
+  font-family: 'Roboto', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   color: #000;
 }
 
-@media (min-width: 768px) and (max-width: 1158px) {
+@media (min-width: 768px) and (max-width: 1439px) {
   .the-process {
     margin: 64px 32px;
   }
@@ -108,11 +108,11 @@
   }
 }
 
-@media (min-width: 1158px) {
+@media (min-width: 1440px) {
   .the-process {
     margin: 112px 64px;
     height: 686px;
-    max-width: 1312px;
+    max-width: 1440px;
     padding: 0;
   }
 
@@ -121,7 +121,7 @@
     flex-direction: row;
     gap: 32px;
     margin-left: 0;
-    max-width: 1312px;
+    max-width: 1440px;
   }
 
   .process-title {
