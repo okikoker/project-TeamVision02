@@ -54,8 +54,6 @@
   margin-left: auto;
 }
 @media screen and (min-width: 768px) {
-  .header-stitch .container {
-  }
   .stitch-header-link {
     display: inline-flex;
     justify-content: center;
