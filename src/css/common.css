@@ -39,43 +39,34 @@ img {
 display: none !important;
 } */
 /* Base style */
+
 .section {
   padding: 64px 20px;
 }
+
 .container {
-  max-width: 335px;
-  padding: 0;
+  width: 100%;
+  max-width: 375px;
+  padding: 0 20px;
   margin: 0 auto;
-  /* outline: 2px solid red;
-outline-offset: -2px; */
 }
-@media only screen and (min-width: 768px) {
+
+@media screen and (min-width: 768px) {
+  .container {
+    max-width: 768px;
+    padding: 0 32px;
+  }
   .section {
     padding: 64px 32px;
   }
-   .container {
-    max-width: 768px;
-  }
 }
-@media only screen and (min-width: 1440px) {
+
+@media screen and (min-width: 1440px) {
+  .container {
+    max-width: 1440px;
+    padding: 0 64px;
+  }
   .section {
     padding: 112px 64px;
   }
-  .container {
-    max-width: 1312px;
-  }
 }
-.section-title {
-  font-weight: 700;
-  font-size: 36px;
-  line-height: 1.2;
-}
-/* Styles for Mobile devices */
-.container {
-  max-width: 335px;
-  padding: 0;
-  margin: 0 auto;
-  /* outline: 2px solid red;
-outline-offset: -2px; */
-}
-
