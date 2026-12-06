@@ -1,0 +1,143 @@
+.the-process {
+  background-color: #fff;
+  padding: 64px 0;
+}
+
+.the-process .container {
+  max-width: 375px;
+  margin: 0 auto;
+}
+
+.process-title {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+  color: #000;
+  margin-bottom: 32px;
+}
+
+.column-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+.column-list li {
+  display: flex;
+  gap: 24px;
+  position: relative;
+}
+
+.column-list li div:first-child {
+  position: relative;
+  width: 40px;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.column-num {
+  display: block;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+  color: #000;
+}
+
+.column-list li:not(:last-child) div:first-child::after {
+  content: '';
+  position: absolute;
+  top: 44px;
+  left: 50%;
+  width: 2px;
+  height: 222px;
+  margin-top: 16px;
+  background-color: #000;
+  transform: translateX(-50%);
+}
+
+.column-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 24px;
+  min-width: 0;
+  flex: 1;
+}
+
+.column-title {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #000;
+}
+
+.column-text {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #000;
+}
+
+@media (min-width: 768px) and (max-width: 1439px) {
+  .the-process {
+    margin: 64px 32px;
+  }
+  .the-process .container {
+    width: 704px;
+    height: 812px;
+    max-width: 1280px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .process-title {
+    text-align: left;
+    margin-left: 0;
+    align-self: flex-start;
+    margin-right: 32px;
+  }
+  .column-list li:not(:last-child) div:first-child::after {
+    height: 120px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .the-process {
+    margin: 112px 64px;
+    height: 686px;
+    max-width: 1440px;
+    padding: 0;
+  }
+
+  .the-process .container {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    margin-left: 0;
+    max-width: 1440px;
+  }
+
+  .process-title {
+    width: 416px;
+    height: auto;
+    border-right: 32px;
+  }
+  .column-content {
+    width: 864px;
+    height: 174px;
+  }
+  .column-list li {
+    border-left: 32px;
+    width: auto;
+  }
+  .column-list li:not(:last-child) div:first-child::after {
+    height: 100px;
+  }
+}

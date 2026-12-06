@@ -1,0 +1,62 @@
+<section class="contacts" id="contacts">
+  <div class="container">
+    <div class="contacts-content">
+      <h2 class="contacts-title">Bring Your Vision to Life</h2>
+
+      <p class="contacts-description">
+        You're in the right place. Share your thoughts with us, and we'll
+        collaborate to make your concept a reality.
+      </p>
+      <form class="contacts-form">
+        <div class="contacts-field">
+          <label class="contacts-label" for="contact-name">Name*</label>
+          <input
+            class="contacts-input"
+            type="text"
+            id="contact-name"
+            name="name"
+            placeholder="Your name"
+            minlength="5"
+            maxlength="64"
+            required
+          />
+        </div>
+        <div class="contacts-field">
+          <label class="contacts-label" for="contact-email">Email*</label>
+          <input
+            class="contacts-input"
+            type="email"
+            id="contact-email"
+            name="email"
+            placeholder="Your email"
+            pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+            required
+          />
+        </div>
+        <div class="contacts-field">
+          <label class="contacts-label" for="contact-message">
+            Describe Your Vision
+          </label>
+          <textarea
+            class="contacts-textarea"
+            id="contact-message"
+            name="message"
+            maxlength="500"
+            placeholder="Tell us about the concept you're imagining. What's the story? What feeling should it evoke? The more details, the better we can understand your unique style."
+          ></textarea>
+        </div>
+        <button class="contacts-button" type="submit">
+          Start the Conversation
+        </button>
+      </form>
+    </div>
+    <img
+      class="contacts-image"
+      src="/img/contacts-image.jpg"
+      alt="Fashion design sketches in a notebook with fabric samples"
+      width="335"
+      height="566"
+      loading="lazy"
+    />
+  </div>
+</section>
