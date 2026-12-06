@@ -43,7 +43,6 @@ display: none !important;
 .section {
   padding: 64px 20px;
 }
-<<<<<<< Updated upstream
 
 .container {
   width: 100%;
@@ -57,9 +56,6 @@ display: none !important;
     max-width: 768px;
     padding: 0 32px;
   }
-=======
-@media only screen and (min-width: 768px) {
->>>>>>> Stashed changes
   .section {
     padding: 64px 32px;
   }
@@ -74,11 +70,9 @@ display: none !important;
     padding: 112px 64px;
   }
 }
-<<<<<<< Updated upstream
-=======
+
 .section-title {
   font-weight: 700;
   font-size: 36px;
   line-height: 1.2;
 }
->>>>>>> Stashed changes
