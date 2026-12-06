@@ -45,7 +45,11 @@
   content: '';
   position: absolute;
   top: 44px;
+<<<<<<< HEAD
+  bottom: 0;
+=======
   bottom: -16px;
+>>>>>>> f58738ead361f7132885d7aebc2f474f790f3e9d
   left: 19px;
   width: 2px;
   background-color: #000;
@@ -99,18 +103,10 @@
     flex: 1;
     min-width: 0;
   }
-
-  .column-list li:not(:last-child) div:first-child::after {
-    height: 120px;
-  }
 }
 
 @media (min-width: 1440px) {
   .the-process .container {
     gap: 80px;
-  }
-
-  .column-list li:not(:last-child) div:first-child::after {
-    height: 100px;
   }
 }
