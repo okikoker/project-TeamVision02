@@ -100,4 +100,7 @@
   .stitch-header-button {
     display: none;
   }
+  .stitch-button-burger-container {
+    gap: 32px;
+  }
 }
