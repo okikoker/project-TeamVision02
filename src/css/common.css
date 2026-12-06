@@ -56,8 +56,11 @@ display: none !important;
     max-width: 768px;
     padding: 0 32px;
   }
+<<<<<<< HEAD
 }
 @media only screen and (min-width: 768px) {
+=======
+>>>>>>> feature/footer
   .section {
     padding: 64px 32px;
   }
@@ -77,4 +80,8 @@ display: none !important;
   font-weight: 700;
   font-size: 36px;
   line-height: 1.2;
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> feature/footer
