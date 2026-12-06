@@ -1,7 +1,7 @@
 /* Базові стилі — Mobile First (від 375px і менших екранів) */
 .hero {
-  padding-top: 24px;
-  padding-bottom: 48px;
+  padding-top: 64px;
+  padding-bottom: 64px;
   text-align: left;
 }
 
@@ -88,7 +88,7 @@
 /* Планшет — від 768px */
 @media screen and (min-width: 768px) {
   .hero {
-    padding-top: 32px;
+    padding-top: 64px;
     padding-bottom: 64px;
   }
 
