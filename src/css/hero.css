@@ -1,7 +1,7 @@
 /* Базові стилі — Mobile First (від 375px і менших екранів) */
 .hero {
-  padding-top: 24px;
-  padding-bottom: 48px;
+  padding-top: 64px;
+  padding-bottom: 64px;
   text-align: left;
 }
 
@@ -86,9 +86,10 @@
 }
 
 /* Планшет — від 768px */
+/* Планшет — від 768px */
 @media screen and (min-width: 768px) {
   .hero {
-    padding-top: 32px;
+    padding-top: 64px;
     padding-bottom: 64px;
   }
 
@@ -118,8 +119,8 @@
 /* Десктоп — від 1312px */
 @media screen and (min-width: 1312px) {
   .hero {
-    padding-top: 48px;
-    padding-bottom: 80px;
+    padding-top: 112px;
+    padding-bottom: 112px;
   }
 
   .hero-container {
@@ -130,23 +131,24 @@
   .hero-content {
     padding: 0;
     gap: 0;
-    width: 100%
-    
+    width: 100%;
+    justify-content: space-between;
   }
 
   .hero-title {
-    flex: 1 1 0;
+    flex: 0 1 616px;
     max-width: 616px;
     font-size: 64px;
     line-height: 1.05;
   }
 
   .hero-body {
-    flex: 1 1 0;
+    flex: 0 1 616px;
     max-width: 616px;
+    margin-left: auto;
   }
 
-  .hero-text{
+  .hero-text {
     font-size: 18px;
   }
 
@@ -154,10 +156,10 @@
     width: auto;
     min-width: 148px;
   }
-}
 
-.hero-img{
+  .hero-img {
     width: 1312px;
-height: 738px;
-margin-top: 40px;
+    height: 738px;
+    margin-top: 40px;
+  }
 }
