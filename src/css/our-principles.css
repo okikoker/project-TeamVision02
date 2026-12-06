@@ -38,3 +38,38 @@
   font-size: 16px;
   line-height: 1.5;
 }
+
+@media screen and (min-width: 768px) {
+  .principles-desc {
+    font-size: 18px;
+  }
+
+  .principles-list {
+    flex-direction: row;
+    gap: 24px;
+  }
+
+  .principles-item {
+    width: calc((100% - 24px) / 2);
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .principles .container {
+    flex-direction: row;
+    align-items: center;
+    gap: 80px;
+  }
+
+  .principles-content {
+    width: 616px;
+  }
+
+  .principles-title {
+    font-size: 48px;
+  }
+
+  .principles-subtitle {
+    font-size: 20px;
+  }
+}

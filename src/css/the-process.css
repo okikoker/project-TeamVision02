@@ -1,11 +1,5 @@
 .the-process {
   background-color: #fff;
-  padding: 64px 0;
-}
-
-.the-process .container {
-  max-width: 375px;
-  margin: 0 auto;
 }
 
 .process-title {
@@ -83,7 +77,11 @@
   color: #000;
 }
 
-@media (min-width: 768px) and (max-width: 1439px) {
+@media (min-width: 768px) {
+  .column-list {
+    gap: 24px;
+  }
+
   .the-process .container {
     display: flex;
     flex-direction: row;
@@ -92,44 +90,27 @@
   }
 
   .process-title {
-    flex: 1;
-    width: auto;
+    width: 380px;
+    flex-shrink: 0;
     margin-bottom: 0;
   }
 
   .column-list {
-    flex: 2;
+    flex: 1;
     min-width: 0;
+  }
+
+  .column-list li:not(:last-child) div:first-child::after {
+    height: 120px;
   }
 }
 
 @media (min-width: 1440px) {
-  .the-process {
-    margin: 112px 64px;
-    height: 686px;
-    max-width: 1440px;
-    padding: 0;
-  }
-
   .the-process .container {
-    display: flex;
-    flex-direction: row;
-    gap: 32px;
-    margin-left: 0;
-    max-width: 1440px;
+    gap: 80px;
   }
 
-  .process-title {
-    width: 416px;
-    height: auto;
-    border-right: 32px;
-  }
-  .column-content {
-    width: 864px;
-    height: 174px;
-  }
-  .column-list li {
-    border-left: 32px;
-    width: auto;
+  .column-list li:not(:last-child) div:first-child::after {
+    height: 100px;
   }
 }

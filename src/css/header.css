@@ -54,8 +54,6 @@
   margin-left: auto;
 }
 @media screen and (min-width: 768px) {
-  .header-stitch .container {
-  }
   .stitch-header-link {
     display: inline-flex;
     justify-content: center;
@@ -89,7 +87,7 @@
     gap: 16px;
   }
 }
-@media screen and (min-width: 1312px) {
+@media screen and (min-width: 1440px) {
   .stitch-header-nav {
     display: block;
   }
@@ -101,5 +99,8 @@
   }
   .stitch-header-button {
     display: none;
+  }
+  .stitch-button-burger-container {
+    gap: 32px;
   }
 }
