@@ -23,6 +23,18 @@
   letter-spacing: 0;
   color: #000000;
 }
+.contacts-content {
+  min-width: 0;
+}
+.contacts-form {
+  width: 100%;
+  min-width: 0;
+}
+.contacts-input,
+.contacts-textarea,
+.contacts-button {
+  box-sizing: border-box;
+}
 .contacts-field {
   margin-bottom: 16px;
 }
@@ -137,15 +149,18 @@
 }
 @media screen and (min-width: 1400px) {
   .contacts .container {
-    max-width: 1312px;
+    max-width: 1200px;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     column-gap: 80px;
     align-items: start;
   }
 
   .contacts-image {
+    display: block;
     width: 100%;
+    max-width: 100%;
+    min-width: 0;
     height: 734px;
     margin-top: 0;
     object-fit: cover;
