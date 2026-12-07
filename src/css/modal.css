@@ -14,7 +14,9 @@
   transition: opacity 250ms ease-in-out;
 }
 .modal-container.is-open {
-  display: none;
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
 }
 .modal {
   background-color: #fff;
@@ -107,12 +109,7 @@
 }
 @media screen and (min-width: 768px) {
   .modal {
-    background-color: #fff;
-    width: 100%;
-    max-width: 768px;
-    height: 490px;
     padding: 0px 32px;
-    min-height: 0;
   }
   .modal-button-link {
     display: none;
