@@ -4,6 +4,11 @@
   padding-bottom: 48px;
 }
 
+.stories .container {
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
 .stories-title {
   margin-bottom: 32px;
   font-weight: 700;

@@ -10,6 +10,14 @@
   gap: 80px;
 }
 
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 48px;
+}
+
 .footer-logo {
   display: inline-flex;
   align-items: center;
@@ -97,11 +105,8 @@
     gap: 32px;
     width: 100%;
   }
+
   .footer-top {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
     gap: 32px;
   }
 
@@ -114,8 +119,9 @@
   .footer .container {
     flex-direction: column;
   }
+
   .footer-top {
-    display: flex;
+    flex-direction: row;
     align-items: center;
     justify-content: space-between;
     gap: 32px;
