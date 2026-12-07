@@ -1,11 +1,5 @@
 .the-process {
   background-color: #fff;
-  padding: 64px 0;
-}
-
-.the-process .container {
-  max-width: 375px;
-  margin: 0 auto;
 }
 
 .process-title {
@@ -47,16 +41,14 @@
   color: #000;
 }
 
-.column-list li:not(:last-child) div:first-child::after {
+.column-list li:not(:last-child)::after {
   content: '';
   position: absolute;
-  top: 44px;
-  left: 50%;
+  top: 43px;
+  bottom: 0;
+  left: 19px;
   width: 2px;
-  height: 222px;
-  margin-top: 16px;
   background-color: #000;
-  transform: translateX(-50%);
 }
 
 .column-content {
@@ -85,59 +77,32 @@
   color: #000;
 }
 
-@media (min-width: 768px) and (max-width: 1439px) {
-  .the-process {
-    margin: 64px 32px;
+@media (min-width: 768px) {
+  .column-list {
+    gap: 24px;
   }
+
   .the-process .container {
-    width: 704px;
-    height: 812px;
-    max-width: 1280px;
     display: flex;
     flex-direction: row;
     align-items: flex-start;
+    gap: 32px;
   }
+
   .process-title {
-    text-align: left;
-    margin-left: 0;
-    align-self: flex-start;
-    margin-right: 32px;
+    width: 380px;
+    flex-shrink: 0;
+    margin-bottom: 0;
   }
-  .column-list li:not(:last-child) div:first-child::after {
-    height: 120px;
+
+  .column-list {
+    flex: 1;
+    min-width: 0;
   }
 }
 
 @media (min-width: 1440px) {
-  .the-process {
-    margin: 112px 64px;
-    height: 686px;
-    max-width: 1440px;
-    padding: 0;
-  }
-
   .the-process .container {
-    display: flex;
-    flex-direction: row;
-    gap: 32px;
-    margin-left: 0;
-    max-width: 1440px;
-  }
-
-  .process-title {
-    width: 416px;
-    height: auto;
-    border-right: 32px;
-  }
-  .column-content {
-    width: 864px;
-    height: 174px;
-  }
-  .column-list li {
-    border-left: 32px;
-    width: auto;
-  }
-  .column-list li:not(:last-child) div:first-child::after {
-    height: 100px;
+    gap: 80px;
   }
 }

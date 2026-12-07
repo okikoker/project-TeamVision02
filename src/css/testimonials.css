@@ -72,7 +72,7 @@
 }
 
 /* Десктоп — від 1312px */
-@media screen and (min-width: 1312px) {
+@media screen and (min-width: 1440px) {
   .stories {
     padding-top: 112px;
     padding-bottom: 112px;

@@ -14,9 +14,7 @@
   transition: opacity 250ms ease-in-out;
 }
 .modal-container.is-open {
-  visibility: visible;
-  opacity: 1;
-  pointer-events: initial;
+  display: none;
 }
 .modal {
   background-color: #fff;
